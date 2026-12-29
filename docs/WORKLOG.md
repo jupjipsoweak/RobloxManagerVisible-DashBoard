@@ -21,4 +21,10 @@
 - Expanded README with requirements, usage, features, security scope, and project layout.
 - Added this worklog and `AGENTS.md` so future AI contributors have explicit project goals and must record task outcomes here.
 - Added `.gitignore` rules for Python cache/bytecode.
-- Created the public repository `jupjipsoweak/RobloxManagerVisible-DashBoard` after the user confirmed public visibility and authorized publishing. This folder has no `.git` directory, and `git`/`gh` are unavailable on PATH; publishing the project files and configuring local synchronization remain pending.
+- Created the public repository `jupjipsoweak/RobloxManagerVisible-DashBoard` after the user confirmed public visibility and authorized publishing.
+
+### 2026-12-29 — GitHub source publication
+
+- Uploaded the project sources and contributor docs to the public repository. GitHub shows root project files, `.gitignore`, `AGENTS.md`, and `docs/WORKLOG.md`; Python cache files were excluded.
+- Verified the repository contents and README through GitHub.
+- Local sync remains incomplete: this workspace has no `.git` directory and neither `git` nor `gh` is on PATH. Install/configure Git and attach the existing remote without overwriting local files before the next local-to-GitHub sync.
