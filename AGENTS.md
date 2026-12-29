@@ -26,4 +26,4 @@ Keep the current project goals and important constraints in this file. Update th
 
 ## Current next goal
 
-The public GitHub repository `jupjipsoweak/RobloxManagerVisible-DashBoard` has been created at the user's request. The current workspace has not been initialized as a Git repository, and `git`/`gh` are not available on PATH. Continue publishing/synchronizing the project sources with the repository and record any progress or blocker in `docs/WORKLOG.md`.
+The public GitHub repository `jupjipsoweak/RobloxManagerVisible-DashBoard` contains the project's source and documentation. This workspace still has no `.git` directory, and `git`/`gh` are not available on PATH, so it has no local `origin` remote. Before further sync work, arrange Git for Windows and attach this workspace safely to the existing `main` branch without overwriting local files. Record progress and blockers in `docs/WORKLOG.md`.
