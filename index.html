@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="th">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10131d">
+    <title>Roblox Player Dashboard</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+</head>
+<body>
+    <main class="shell">
+        <header class="topbar">
+            <a class="brand" href="/" aria-label="Roblox Player Dashboard home">
+                <span class="brand-mark" aria-hidden="true"><span></span></span>
+                <span>PLAYER<span class="brand-light">CONTROL</span></span>
+            </a>
+            <div class="local-status"><span class="status-dot"></span> LOCAL SESSION</div>
+        </header>
+
+        <section class="intro">
+            <div class="eyebrow"><span class="eyebrow-line"></span> WINDOWS DESKTOP</div>
+            <h1>Roblox <span>Player</span><br>Dashboard</h1>
+            <p class="subtitle">จัดการหน้าต่าง Roblox Player ที่กำลังทำงาน แยกแต่ละหน้าต่างด้วย PID</p>
+        </section>
+
+        <section class="summary" aria-label="สรุปสถานะ">
+            <div class="summary-card">
+                <span class="summary-icon icon-purple">◈</span>
+                <div><span class="summary-value" id="total-count">—</span><span class="summary-label">กำลังทำงาน</span></div>
+            </div>
+            <div class="summary-card">
+                <span class="summary-icon icon-green">◉</span>
+                <div><span class="summary-value" id="visible-count">—</span><span class="summary-label">แสดงอยู่</span></div>
+            </div>
+            <div class="summary-card">
+                <span class="summary-icon icon-amber">◌</span>
+                <div><span class="summary-value" id="hidden-count">—</span><span class="summary-label">ซ่อนอยู่</span></div>
+            </div>
+        </section>
+
+        <section class="instances-section">
+            <div class="section-heading">
+                <div>
+                    <div class="eyebrow">PROCESS MANAGER</div>
+                    <h2>Player instances</h2>
+                </div>
+                <button class="refresh-button" id="refresh-button" type="button">
+                    <span aria-hidden="true">↻</span> รีเฟรช
+                </button>
+            </div>
+            <div class="instance-list" id="instance-list" aria-live="polite">
+                <div class="loading-card">กำลังค้นหา Roblox Player...</div>
+            </div>
+            <div class="error-message" id="error-message" role="status" hidden></div>
+        </section>
+
+        <footer class="footer">
+            <span>ตรวจหาอัตโนมัติทุก 2.5 วินาที</span>
+            <span class="footer-note">คำสั่งซ่อนมีผลกับหน้าต่างเท่านั้น · PID ยังทำงานตามปกติ</span>
+        </footer>
+    </main>
+</body>
+</html>
